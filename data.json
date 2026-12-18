@@ -1,7 +1,21 @@
 {
-  "generado": "2026-12-18T06:52:14.970Z",
-  "total": 36,
+  "generado": "2026-12-18T13:29:36.355Z",
+  "total": 37,
   "avisos": [
+    {
+      "id": "recNHit6ZDcvR7nau",
+      "numero": 129,
+      "cliente": "Bodegas Mezquita",
+      "emplazamiento": "Cespedes",
+      "maquina": "Aire acondicionado",
+      "fecha": "2026-12-18T07:21:46.312Z",
+      "estado": "Pendiente",
+      "paro": true,
+      "descripcion": "Hace mucho ruido y los vecinos se quejan",
+      "identificado": "Rafa Romero",
+      "urlPublica": "",
+      "adjuntos": []
+    },
     {
       "id": "recM4RmDJh10qJ9Xt",
       "numero": 128,
@@ -45,10 +59,10 @@
       "adjuntos": [
         {
           "nombre": "17956187983297964438581578614317.jpg",
-          "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797588000000/DaFCJpd0JVQ5GzsxsEWBeQ/W0JcHBWKJL7oMVKkkCbiGVYK4QzTG-td-4aXLnFiJGbaEJoYO9UjdoCYNM6-JuqlpI8va197Nf_STF7ljcysGeJ3REqdDLudV4VQBzJq2xZZyK_14gxMyUbI2xp_T3rX2R6JIORisMS-MRQBRLY60T9XZmuMCdwFzMD6Xl1mhHFcaX4DXuqRAYPV7Zs_e3sZ/EftcrzN7jJfSwbGfkHhq4WjMUw9lAG58NBDTzIOEiMc",
+          "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797609600000/CwXPteNPI7RBOWqSgti9rg/dkvc6PSFJX-vZlRdM8LOwJ_Us3MdYols6QMsfi3oz9O5agBnYrb_8JCqm491uih7-kwTcip4od4bwfpzVcD-ntaojXFy5ts-uS9wc_oJZW5tKnv6qiSGIvC5BbGup9e32dbCZqzgX5hcuCiDO6DscJsVr1m0VAd93w4tyoM7gPzbm_1frWq3exSFE8H5OKuU/e5-eWiRVEsECOZbOsNrXl03H7rB2tTWOBFDCR0O-W8Q",
           "mime": "image/jpeg",
           "clase": "imagen",
-          "miniatura": "https://v5.airtableusercontent.com/v3/u/60/60/1797588000000/RB_rqYNVTb4ze2ZAwzMMyg/1gPuEf-hz6p60C-2wGdZzcOzKNKChw400XR3Mafa3wb92ttHlTV7n2rg6pH88gGR07SeapT3ARPO370KVEgI4HwZBCjP9rNlNwxgQ9BGkfwZeeSf-WE0NusBl4I5OYD0Y5hVGdiOgoWP7gpKVgpyOA/a8aYFU2jaQSwUxxIXMwgfda14Y5Tj7_68IT-GyTl-JA",
+          "miniatura": "https://v5.airtableusercontent.com/v3/u/60/60/1797609600000/9D0pQEi0IvA5mfu1KSFdyQ/i-gp6C7GW1wbGqkFUE7k1Hcd8A8vv96mfcoPrw7SL65lHvI-KvFz7bfK3CvlsJ00cgF-3tSb_FFXgP8ZGLW-FNhPIvdOuBVDmqd3SS55ojAv5pHv3Vy6q05I4bimJg7tFmYrcjs0EVb5N2B3-NDSMA/H8Ku_IQe0dtFHyPcuwUr8Jot3WI_IoahQawWy9_vSbQ",
           "tamano": 3439382
         }
       ]
@@ -180,10 +194,10 @@
       "adjuntos": [
         {
           "nombre": "IMG-20261020-WA0001.jpg",
-          "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797588000000/VT3UBDkrV3VVUVqZQEfcYg/aQpbpMcXgTWK4W2tLXnupklFm1B5ZLg67SIfvO80sqQBi1ZUnuyveMv1GQl2XVTj7Fl7V1EZBix7bm32n5tgNAJgn6qBdhfSIcYdhaeSJnxiiolo-t2uTo2OeOwRxiw8KetPgSadUgOc-GrT1Ol72For-2I38B2OdZk3zkIEkT8/3x6hOFCXgSmJtFOKlGDIcwRRqTNXtw9EkYxsEzlRPa8",
+          "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797609600000/fZTH5uRpTpik1pMbN69CDw/CZPC49CarQLy6Fi9y1OJLUhNcdyX-UlUhQHTebC1LJdPG94vxnImdK7H_BNb6rLlh3t-ba7hx-Ihnm8ZQWsh-DuX5qUXY9f4WLQcd6wfXtdWBCYkTNcg-q9-KmA-OCECY2J5oSvyew_jzGekPYIUytyFwCd0Ay2MwWkoijvTW6U/uG2dasbvsh1OZkG_mF3bxgnoyYHcGMkHbch1Sgj_2a4",
           "mime": "image/jpeg",
           "clase": "imagen",
-          "miniatura": "https://v5.airtableusercontent.com/v3/u/60/60/1797588000000/Ek27sTdUYrs3JNye7nJWTw/VE5H1V27Ob0pt4ag3FLyxvxLuvq-_wdtSwNAOpc89vDYVa-2lZmw4mBviEeOFtQ0RFQ5wcV1UBO2LV2PnGZITnIAUStyJT-E1xtA2mz2nnU9jjXup20YR_DyDmIdndpSWYbZznMH9OMJcy-Oe2W_7g/s7Hx6maRbQUMeKQyarCp3CV5iDPtaeOLiqY3UZOkYsk",
+          "miniatura": "https://v5.airtableusercontent.com/v3/u/60/60/1797609600000/wsPFFa_mo7XEIFwMOerb4w/bQ2ne6BfBYz8TVDnC532ues6wIF7NMl1mRXIllhm2XX9OZe8hjHV7WFVKMkB7MwkLurJCi6j-klp6dFBGquO4N8gcNB1SFk97iGp1We5M8Lbg4jIJVAHxpYk5Qjz0wBatyWYBkrl1JihwKRwsWiVjg/eP9iHJWe9JEHdRqvDFmmSvctfr2LitcrsUpEAj2xrM0",
           "tamano": 154495
         }
       ]
@@ -287,10 +301,10 @@
       "adjuntos": [
         {
           "nombre": "IMG-20260930-WA0084.jpg",
-          "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797588000000/C4VIiA2EHZwA50exIWtpcg/pt0aJAGxieXlOY_2tbwrUXFUpQXBlegjo1DqszW_jgydpmd4GGC8uxKIkmHRb13NlTu4zpttHdXiI3OUc7a2xEJvycCZuxm5QkmDj8kpLllAtD5mGqGsiRAop72HtPX57rf00nuV4I5oBsPWUlNwgH1XsrlT6Mh8r7-i_3Esne4/TgjRAw0uhY328oA26hw0A0PCk4Xu69nOpIFedG84txI",
+          "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797609600000/y4m0g9lbQzA2hbknG1ecBw/e2VnnmfpPB2PoQ8WN4KClIH-VhQ7K4AiDz228PbVcJeh-xZbnQ7mQ07CwRS9UQr5k6tDBI3bYwOQ1cL0l0-7ckRaGUps_9EDIT5ju1SFqLQ7oBmIm42BXLhNlHm98MZVtFDQ65GkIz9f8yByKUjgilDsnhlLaBW5RIYqcWTBBSs/YC3q3zLjbWrNH_IeCxCIFZUohjpzc4Lh47_FcdR5-kY",
           "mime": "image/jpeg",
           "clase": "imagen",
-          "miniatura": "https://v5.airtableusercontent.com/v3/u/60/60/1797588000000/w7z-BAtGTIXjc6JAP74kGg/mtd12JcP_rbQGEN2p-xUYbHRpnfIMr0bDfgo6qYb3PjZU8Iq4ptC4-K5Een1j9ZOY336b8zJiiE9da4dn04gz56wCrEzovvd8oawuyZolIRCv40SyQ4BQb3Il_O2ytqMCjb0yCxTrtE_ZJOzleJsTg/48b_uTgYZvZJEGxx78c47Qc434eo3qIT1O8I1qc2QaM",
+          "miniatura": "https://v5.airtableusercontent.com/v3/u/60/60/1797609600000/-SLhnjwN7LGkMqYWyqpSEQ/YEChwreF-YBBvgZPnI2eh6ev_v3ztnxcgHg9hFK93wQeSrURHrydCw2L_FxQMSbiB2MskklxtyuuQoMU1VuuZYPTECEK3-ItmxD3Gq-RlTg81nJ4GM8n61AnTw1qU6uz0PrSDL_NpxCT4BYfBPW8Bg/aVfZnKEIm2Ej8cuyQDxbwweXJEqUWIHWVg1E74Glihc",
           "tamano": 209495
         }
       ]
@@ -310,10 +324,10 @@
       "adjuntos": [
         {
           "nombre": "IMG-20261003-WA0001.jpg",
-          "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797588000000/jg7Tbu5l-JZg1zm9_Lk-kA/99cdUjlS4pfcL4GO0b1FFSsI6LfmKIXKZkhBN1S9GM-eCvojn5Td51T4A2VmKLO91v0Lpocz1VwMXedx2f-IQwvdW6ZlSPRjHWV54Yq3fyi4ZtOfB_V_CCOHnuyr6ghFZQtu-FGYUNpJnRf9X4jCRJ8x8CuPYY5AO2n1XAPdkZY/0xqQVNom40JfzS_6-5tzmXRr4dmBfHnpSpOLoLi4vI8",
+          "url": "https://v5.airtableusercontent.com/v3/u/60/60/1797609600000/4EMneVbFQCqmP_IcUW9p3Q/H57m_I_k1rQ70hymVBB3OeBt-fUYGxiqO_GDP7shVzN2hdyDaigeMYGIfCEfbNX8UrqR-uFN7G60NUcxE9Bfkvc8gpHD2khqgSi1qPAh_cV4if-rse0qz-KDGRN4uHRe81RF330wIiv2YdwTkTWY_QVpYpquylcvU9i3GRno3vk/veAlE-TITc5kTbC13FB00F3wVk-VY3MQGF5WjZNPkF0",
           "mime": "image/jpeg",
           "clase": "imagen",
-          "miniatura": "https://v5.airtableusercontent.com/v3/u/60/60/1797588000000/S05cNEymC9tHKUGKkdxbwg/Ssodyd6RJkAvOom4EOVdA4HYYNFpylifMActpKC-MWV_jIK1wHkIt0hn0jIJLyaU6HywzK_8PQgXW0NVdOcBQ5z1XEezok3v-v62AZTUcb167vowRqjJP0C4LjMC1OLZBytsjwJjMjiVk450lsNfAA/aU5YD5mYusdRhG64Sc1YJ_YdQjp-RzXvXF1WseN8hZs",
+          "miniatura": "https://v5.airtableusercontent.com/v3/u/60/60/1797609600000/dukCdQ7W5shNZeOvBqRwRA/6wfc9amqkuFLEzyxYJsvG9mBLFpL4OPmDJvsAoPMJO7jwizH_hzXdZuxuYiDsk3PJ2LqWM_vQAPb0WuVHUfhU3omf4-xXOqFwylsBoGUsgS2imz5XWMx9ySVebmEwWLVHKhH_mME_3fKgWxQmWtbUA/IjKMk9q4MIcYHcwP55D-2I1rR-qtvayuTgTAw7xtWfM",
           "tamano": 182176
         }
       ]
